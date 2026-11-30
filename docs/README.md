@@ -35,7 +35,7 @@ Implementation of a frequency Newick.
 
 ![BinaryNewickVector](pics/BinaryNewickVector_TestBinaryNewickVector_4_0.png)
 
-#### [Brainweaver](https://richelbilderbeek.github.io/Brainweaver/)
+#### [Brainweaver](https://richelbilderbeek.github.io/BrainWeaver/)
 
 Mindmapping tool.
 
