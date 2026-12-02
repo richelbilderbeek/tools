@@ -4,6 +4,7 @@ This is Richèl Bilderbeek's collection of tools:
 the tools I have written (mostly in [C++](https://github.com/richelbilderbeek/cpp/blob/master/content/Cpp.md))
 and tools I use.
 Tools for entertainment purposes can be found at [my games page](https://richelbilderbeek.github.io/games/).
+Tools to test C++ classes can be found at [the Testing tools page](testing_tools.md).
 
 ## Tools I have written
 
