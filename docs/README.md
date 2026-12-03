@@ -548,7 +548,7 @@ Generates random C++ code.
 
 ![Random Code (VCL)](pics/RandomCodeVcl_ToolRandomCode_1_0.png)
 
-#### [Refrigerator Puzzle Solver](https://richelbilderbeek.github.io/RefrigeratorPuzzleSolverVcl/)
+#### [Refrigerator Puzzle Solver](https://richelbilderbeek.github.io/refrigerator_puzzle_solver/)
 
 Solves a certain refrigerator puzzle.
 
