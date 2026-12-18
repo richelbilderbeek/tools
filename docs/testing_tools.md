@@ -102,7 +102,7 @@ Tool to test the ImageCanvas class, written in C++.
 
 ![TestImageCanvas](pics/ToolTestImageCanvas_1_0.png)
 
-## [TestKeyboardFriendlyGraphicsView](https://github.com/richelbilderbeek/TestKeyboardFriendlyGraphicsView)
+## [QtKeyboardFriendlyGraphicsView](https://github.com/richelbilderbeek/QtKeyboardFriendlyGraphicsView)
 
 Tool to test the QtKeyboardFriendlyGraphicsView class, written in C++ using Qt.
 
