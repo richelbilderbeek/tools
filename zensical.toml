@@ -12,7 +12,8 @@ extra_javascript = [
 nav = [
   { "Start" = "README.md"},
   { "Statuses" = "statuses.md"},
-  { "Testing tools" = "testing_tools.md"}
+  { "Testing tools" = "testing_tools.md"},
+  { "About me" = "about_me.md" },
 ]
 
 [project.theme]
