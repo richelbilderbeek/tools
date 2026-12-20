@@ -1,0 +1,131 @@
+/*
+ * Carpenter / woodworking style for the 'tools' section of the website.
+ *
+ * Subtle on purpose: body text keeps the normal font,
+ * only the headings, screenshots and background get a workshop touch.
+ *
+ * Only used on pages under tools/, which get <body data-section="tools">
+ * from docs/javascripts/section.js
+ * (on the combined website: from its section_class.js)
+ */
+
+/* Self-hosted, so no visitor data goes to Google; license in docs/fonts */
+@font-face {
+  font-family: "Zilla Slab";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/zilla-slab-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Zilla Slab";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/zilla-slab-latin-600-normal.woff2") format("woff2");
+}
+
+body[data-section="tools"] {
+  --wood-font: "Zilla Slab", Rockwell, Georgia, serif;
+  --wood-walnut: #5b3a1e;
+  --wood-oak: #b07a3e;
+  --wood-pine: #e3c08d;
+  --wood-sawdust: #fbf7f0;
+  --wood-pencil: rgba(91, 58, 30, 0.45);
+}
+
+[data-md-color-scheme="slate"] body[data-section="tools"],
+body[data-section="tools"][data-md-color-scheme="slate"] {
+  --wood-walnut: #e3c08d;
+  --wood-sawdust: transparent;
+  --wood-pencil: rgba(227, 192, 141, 0.45);
+}
+
+/* A warm, sawdust-coloured background with a very faint grain */
+body[data-section="tools"] .md-main {
+  background-color: var(--wood-sawdust);
+  background-image: repeating-linear-gradient(
+    92deg,
+    transparent 0,
+    transparent 7px,
+    rgba(176, 122, 62, 0.025) 7px,
+    rgba(176, 122, 62, 0.025) 8px,
+    transparent 8px,
+    transparent 19px
+  );
+}
+
+/* Slab-serif headings in walnut */
+body[data-section="tools"] .md-typeset h1,
+body[data-section="tools"] .md-typeset h2,
+body[data-section="tools"] .md-typeset h3,
+body[data-section="tools"] .md-typeset h4 {
+  font-family: var(--wood-font);
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--wood-walnut);
+}
+
+body[data-section="tools"] .md-typeset h1 {
+  font-size: 2.2rem;
+}
+
+body[data-section="tools"] .md-typeset h1 a,
+body[data-section="tools"] .md-typeset h2 a,
+body[data-section="tools"] .md-typeset h3 a,
+body[data-section="tools"] .md-typeset h4 a {
+  color: inherit;
+}
+
+/* Section titles with a folding-rule (ruler) below, with tick marks */
+body[data-section="tools"] .md-typeset h2 {
+  font-size: 1.5rem;
+  padding-bottom: 0.7rem;
+  background-image:
+    repeating-linear-gradient(to right, var(--wood-walnut) 0 1px, transparent 1px 50px),
+    repeating-linear-gradient(to right, var(--wood-walnut) 0 1px, transparent 1px 10px),
+    linear-gradient(var(--wood-pine), var(--wood-pine));
+  background-size: 100% 0.5rem, 100% 0.25rem, 100% 0.5rem;
+  background-position: left bottom, left bottom, left bottom;
+  background-repeat: no-repeat;
+}
+
+/* Categories, with a pencil-line below */
+body[data-section="tools"] .md-typeset h3 {
+  font-size: 1.2rem;
+  padding-bottom: 0.2rem;
+  border-bottom: 2px dashed var(--wood-pencil);
+}
+
+/* Tool names, with a carpenter's square in front */
+body[data-section="tools"] .md-typeset h4 {
+  font-size: 1rem;
+}
+
+body[data-section="tools"] .md-typeset h4::before {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.45em;
+  border-left: 3px solid var(--wood-oak);
+  border-bottom: 3px solid var(--wood-oak);
+}
+
+/* Screenshots in a thin oak frame */
+body[data-section="tools"] .md-typeset img:not(table img) {
+  border: 4px solid var(--wood-pine);
+  outline: 1px solid var(--wood-oak);
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(91, 58, 30, 0.2);
+  margin: 0 0.6rem 0.8rem 0;
+}
+
+/* Table headers (e.g. on the statuses page) as a pine plank */
+body[data-section="tools"] .md-typeset table:not([class]) th {
+  font-family: var(--wood-font);
+  font-weight: 600;
+  background-color: var(--wood-pine);
+  color: #3a2410;
+}
