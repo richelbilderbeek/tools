@@ -7,6 +7,7 @@ the tools I have written (mostly in [C++](https://github.com/richelbilderbeek/cp
 and tools I use.
 Tools for entertainment purposes can be found at [my games page](https://richelbilderbeek.github.io/games/).
 Tools to test C++ classes can be found at [the Testing tools page](testing_tools.md).
+Screenshots of older versions can be found at [the Older screenshots page](older_screenshots.md).
 
 ## Tools I have written
 
