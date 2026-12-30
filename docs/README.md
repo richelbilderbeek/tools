@@ -329,6 +329,13 @@ Examine state observers.
 
 ![StateObserver](pics/StateObserver_2_0.png)
 
+#### [StochasticityInspector](https://github.com/richelbilderbeek/StochasticityInspector)
+
+Inspect stochastic processes,
+such as Brownian motion and the Ornstein-Uhlenbeck process.
+
+![StochasticityInspector](pics/StochasticityInspector_1_0.png)
+
 #### [StyleSheetSetter](https://richelbilderbeek.github.io/StyleSheetSetter/)
 
 Edit the stylesheet of an application.
