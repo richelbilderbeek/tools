@@ -23,6 +23,7 @@ nav = [
   { "Start" = "README.md"},
   { "Statuses" = "statuses.md"},
   { "Testing tools" = "testing_tools.md"},
+  { "Completed and unmaintained" = "completed_and_unmaintained.md"},
   { "Older screenshots" = "older_screenshots.md"},
   { "About me" = "about_me.md" },
 ]
